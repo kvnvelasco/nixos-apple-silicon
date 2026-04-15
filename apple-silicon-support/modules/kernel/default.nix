@@ -21,7 +21,7 @@
     powerManagement.cpuFreqGovernor = lib.mkOverride 800 "schedutil";
 
     boot.initrd.availableKernelModules = [
-      # list of initrd modules stolen from
+      # list of initrd nixos stolen from
       # https://github.com/AsahiLinux/asahi-scripts/blob/f461f080a1d2575ae4b82879b5624360db3cff8c/initcpio/install/asahi
       "apple-mailbox"
       "apple_nvmem_spmi"
