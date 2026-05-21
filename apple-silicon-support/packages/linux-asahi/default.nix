@@ -41,7 +41,6 @@
               structuredExtraConfig = with lib.kernel; {
                 # Needed for GPU
                 ARM64_16K_PAGES = yes;
-
                 ARM64_MEMORY_MODEL_CONTROL = yes;
                 ARM64_ACTLR_STATE = yes;
 
